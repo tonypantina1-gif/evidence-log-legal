@@ -5,7 +5,7 @@ permalink: /terms/
 
 # TenantLog Terms of Use
 
-_Last updated: 6 November 2026_
+_Last updated: 19 November 2026_
 
 These terms apply to your use of the TenantLog app ("the app"), provided by Faton Pantina ("we"). They add to Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which also applies. If the two conflict, Apple's agreement takes priority. By using the app you agree to these terms.
 
@@ -36,7 +36,7 @@ Your records are stored on your iPhone. They are copied to your own iCloud accou
 
 ## 5. Purchases
 
-TenantLog Pro is available as a one-off lifetime purchase, or as a monthly or yearly subscription, through Apple's App Store. Prices are shown in the app before you buy.
+TenantLog Pro is available as a monthly or yearly subscription through Apple's App Store. Prices are shown in the app before you buy.
 
 - Payment, renewal, cancellation and refunds are handled by Apple under the App Store terms.
 - Monthly and yearly subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period, in **Settings → Apple ID → Subscriptions**.
