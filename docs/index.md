@@ -1,11 +1,11 @@
 ---
-title: TenantLog
+title: Rentstamp
 permalink: /
 ---
 
-# TenantLog: Rental Evidence
+# Rentstamp: Rental Evidence
 
-TenantLog helps tenants keep a dated, fingerprinted record of damp, mould and repair problems, entirely on their own iPhone.
+Rentstamp (formerly TenantLog) helps tenants keep a dated, fingerprinted record of damp, mould and repair problems, entirely on their own iPhone.
 
 - [Privacy Policy](privacy/)
 - [Terms of Use](terms/)

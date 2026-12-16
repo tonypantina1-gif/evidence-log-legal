@@ -1,6 +1,6 @@
-# TenantLog: legal pages
+# Rentstamp: legal pages
 
-Privacy Policy and Terms of Use for the TenantLog iPhone app, served by GitHub Pages from `docs/`.
+Privacy Policy and Terms of Use for the Rentstamp iPhone app, served by GitHub Pages from `docs/`.
 
 - Privacy Policy: https://tonypantina1-gif.github.io/evidence-log-legal/privacy/
 - Terms of Use: https://tonypantina1-gif.github.io/evidence-log-legal/terms/

@@ -3,15 +3,15 @@ title: Terms of Use
 permalink: /terms/
 ---
 
-# TenantLog Terms of Use
+# Rentstamp Terms of Use
 
-_Last updated: 19 November 2026_
+_Last updated: 16 December 2026_
 
-These terms apply to your use of the TenantLog app ("the app"), provided by Faton Pantina ("we"). They add to Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which also applies. If the two conflict, Apple's agreement takes priority. By using the app you agree to these terms.
+These terms apply to your use of the Rentstamp app ("the app"), provided by Faton Pantina ("we"). They add to Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which also applies. If the two conflict, Apple's agreement takes priority. By using the app you agree to these terms.
 
 ## 1. What the app does
 
-TenantLog helps you keep your own record of problems with a rented home: notes, photos, communications, costs, visits and documents. It can produce reports and letter templates from that record.
+Rentstamp helps you keep your own record of problems with a rented home: notes, photos, communications, costs, visits and documents. It can produce reports and letter templates from that record.
 
 ## 2. Not legal advice
 
@@ -36,7 +36,7 @@ Your records are stored on your iPhone. They are copied to your own iCloud accou
 
 ## 5. Purchases
 
-TenantLog Pro is available as a monthly or yearly subscription through Apple's App Store. Prices are shown in the app before you buy.
+Rentstamp Pro is available as a monthly or yearly subscription through Apple's App Store. Prices are shown in the app before you buy.
 
 - Payment, renewal, cancellation and refunds are handled by Apple under the App Store terms.
 - Monthly and yearly subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period, in **Settings → Apple ID → Subscriptions**.
@@ -61,7 +61,7 @@ The app is provided "as is" and "as available". To the extent the law allows:
 - we make no promise that the app will be error-free, uninterrupted or suitable for any particular purpose, or that any information in it is complete, accurate or up to date;
 - we are not liable for any loss arising from your use of the app or reliance on its content, including loss of data, loss of a deposit, money you spend or claim, or the outcome of any dispute, complaint or legal proceedings;
 - we are not liable for any indirect or consequential loss; and
-- our total liability to you for anything relating to the app is limited to the amount you paid for TenantLog Pro in the 12 months before the claim.
+- our total liability to you for anything relating to the app is limited to the amount you paid for Rentstamp Pro in the 12 months before the claim.
 
 Nothing in these terms excludes or limits liability that cannot be excluded or limited by law, such as liability for death or personal injury caused by negligence, or for fraud, and nothing affects your statutory rights as a consumer where you live.
 
